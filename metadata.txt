@@ -1,0 +1,20 @@
+[general]
+name=AI Copilot 截图问答 (Screenshot Q&A)
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=框选屏幕区域截图，把截图和问题发送给 AI Copilot 绑定的模型并流式显示回答。Select a screen region and ask the model configured in AI Copilot; the answer streams into a resizable dialog. UI available in 中文 / English.
+version=1.1.0
+author=DS
+email=
+about=点击工具栏按钮后，鼠标变成十字光标，拖动框选屏幕上的任意区域；随后弹出一个可缩放的对话框，上方显示截图，下方输入问题并点击“发送”，插件会把截图和问题发送给 AI Copilot 已配置的 AI（DeepSeek / OpenAI / Gemini / Claude / Ollama），并把回答流式显示在对话框中。
+    Click the toolbar button, drag a box over any part of the screen, then type a question in the dialog and press Send. The screenshot and question are sent to the model already configured in AI Copilot (DeepSeek / OpenAI / Gemini / Claude / Ollama) and the answer streams into the same resizable dialog.
+    默认直接复用 AI Copilot 插件的服务商、模型和 API Key；也可以在“设置”里为本插件单独配置。界面语言可在设置中选择“跟随系统 / 中文 / English”。
+    By default the plugin reuses the AI Copilot provider, model and API key; a standalone configuration is also available. The interface language can be set to Auto / 中文 / English in Settings.
+    DeepSeek 的 deepseek-chat / deepseek-reasoner 不支持图片输入，插件会自动改用 deepseek-flash 读图。DeepSeek chat/reasoner models do not accept images; the plugin switches to deepseek-flash automatically.
+category=Plugins
+icon=icon.png
+tags=ai,copilot,screenshot,vision,deepseek,chatgpt,qgis,bilingual
+experimental=False
+deprecated=False
+supportsQt6=False
+hasProcessingProvider=no
